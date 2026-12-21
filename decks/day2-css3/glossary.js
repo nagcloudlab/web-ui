@@ -1,0 +1,21 @@
+/* Glossary for Web UI Day 2 (one source for the G panel and the terminology slide). */
+Deck.glossary([
+  { term: 'Selector', short: 'which elements a rule targets', def: 'The part of a CSS rule before the braces that picks which elements to style.', example: '.card, #logo, nav a' },
+  { term: 'Specificity', short: 'how strong a selector is', def: 'A score (ids, classes, elements) the browser uses to decide which rule wins when two rules set the same property.', example: '#nav a = 1-0-1' },
+  { term: 'Combinator', short: 'joins selectors by relationship', def: 'A symbol between two selectors that describes how the elements are related: space (descendant), > (child), + (next sibling), ~ (later siblings).', example: 'ul > li' },
+  { term: 'Pseudo-class', short: 'a state or position', def: 'A keyword after one colon that selects elements in a state or position.', example: 'a:hover, li:nth-child(2)' },
+  { term: 'Pseudo-element', short: 'a part of an element', def: 'A keyword after two colons that styles part of an element or adds generated content.', example: 'p::first-line, .tag::before' },
+  { term: 'Transition', short: 'smooth change between two states', def: 'Animates a property change (for example on hover) over a duration instead of jumping.', example: 'transition: transform .3s;' },
+  { term: 'Transform', short: 'move, rotate, scale', def: 'Changes how an element is drawn (translate, rotate, scale) without affecting the layout around it.', example: 'transform: scale(1.05);' },
+  { term: 'Flexbox', short: 'layout in one direction', def: 'A layout mode that arranges children in a row or a column and shares out the space between them.', example: 'display: flex;' },
+  { term: 'Main axis', short: 'the direction flex items flow', def: 'The direction set by flex-direction (row = left to right). justify-content works along it.', example: 'flex-direction: row' },
+  { term: 'Cross axis', short: 'across the main axis', def: 'The direction at right angles to the main axis. align-items works along it.', example: 'top to bottom in a row' },
+  { term: 'Grid', short: 'layout in rows and columns', def: 'A layout mode that places children into rows and columns at the same time.', example: 'display: grid;' },
+  { term: 'fr unit', short: 'a share of the free space', def: 'A grid unit meaning one fraction of the remaining space.', example: '1fr 2fr = one third, two thirds' },
+  { term: 'Custom property', short: 'a CSS variable', def: 'A value you name once (--brand) and reuse with var(). Changing it changes every place that uses it.', example: '--brand: #2563EB;', aka: 'CSS variable' },
+  { term: 'Media query', short: 'CSS for some screens only', def: 'A rule block that applies only when a condition is true, such as a minimum screen width.', example: '@media (min-width: 768px)' },
+  { term: 'Breakpoint', short: 'the width where layout changes', def: 'A screen width at which a media query switches the layout.', example: '768px (tablet)' },
+  { term: 'Mobile-first', short: 'small screens first', def: 'Write the phone layout as the default CSS, then add min-width media queries for bigger screens.', example: '@media (min-width: 1024px)' },
+  { term: 'Keyframes', short: 'the steps of an animation', def: 'An @keyframes rule names an animation and describes the styles at its start, middle and end.', example: '@keyframes pulse { … }' },
+  { term: 'Gradient', short: 'a smooth blend of colours', def: 'An image made by CSS that blends two or more colours.', example: 'linear-gradient(#2563EB, #7C3AED)' },
+]);
