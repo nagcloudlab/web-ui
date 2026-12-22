@@ -205,27 +205,59 @@ const triple = multiplier(3);
 // => code tangling aka tightly coupled logic
 // => code scattered logic
 
+// Solution : HOF (Higher-Order Function) 
+
 function hello(){
     console.log("Hello"); // greeting-logic
-    console.log("😁"); // smile-emoji-logic
 }
-
-function hello_without_smile(){
-    console.log("Hello");
-}
-
 function hi(){
-    console.log("Hi");
-    console.log("😁");
+    console.log("Hi"); // greeting-logic
 }
 function bye(){
-    console.log("Bye");
-    console.log("😁");
+    console.log("Bye"); // greeting-logic
+}
+
+// HOF (Higher-Order Function) to add emoji to greeting functions
+function withEmoji(fn, emoji="😁") {
+    return function() {
+        fn();
+        console.log(emoji); // smile-emoji-logic
+    };
+}
+
+// HOF (Higher-Order Function) to add authentication check to greeting functions
+function withAuth(fn) {
+    return function() {
+        console.log("👮🏻")
+        fn();
+    };
+}
+
+const helloWithAuthAndEmoji = withEmoji(withAuth(hello),"☺️");
+// helloWithAuthAndEmoji();
+
+
+
+
+//-------------------------------------------
+// Function Closures
+//-------------------------------------------
+
+// A closure is a function that "remembers" the environment in which it was created.
+// In this example, the inner function `learn` forms a closure over the variable `notes` defined in the outer function `teach`.
+
+function teach(subject) {
+    console.log("teaching " + subject);
+    let notes = "Some notes about " + subject;
+    let fun="bla bla bla";
+    function learn() {
+        debugger; // This will allow us to inspect the closure in the developer tools
+        console.log("learning with " + notes);
+    }
+    console.log("teaching ends");
+    return learn;
 }
 
 
-hello();
-hi();
-bye();
-
-// New Req-'hello' without smile-emoji
+const learnJS = teach("JavaScript");
+learnJS();
