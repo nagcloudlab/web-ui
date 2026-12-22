@@ -68,10 +68,11 @@ level-1 ( core concepts )
 ------------------------------------------------------
 
 1. data types
-2. execution context aka scope and environment
-3. functions ( deep )
-4. objects and prototypes
-5. 'this' keyword and context
+2. literal style objects
+3. execution context aka scope and environment
+4. functions ( deep )
+5. objects and prototypes
+6. 'this' keyword and context
 
 level-2 ( advanced concepts )
 ------------------------------------------------------
