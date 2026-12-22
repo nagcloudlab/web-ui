@@ -9,7 +9,7 @@ Execution context aka scope in JavaScript:
  -> by default, the global execution context is created with .js file execution
 
  context has 2 phases:
-
+ 
  -> creation phase
      => any variable declared with 'var' keyword, is hoisted and initialized with 'undefined'
  -> execution phase
