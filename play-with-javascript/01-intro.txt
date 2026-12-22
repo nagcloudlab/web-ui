@@ -1,0 +1,94 @@
+
+
+
+------------------------------------------------------
+why we need javascript language?
+------------------------------------------------------
+
+  -> can develop dynamic and interactive web pages 
+  -> can develop server-side applications
+  -> can develop mobile applications
+  -> can develop desktop applications
+  -> can develop command-line tools
+
+
+------------------------------------------------------
+javascript language features
+------------------------------------------------------
+
+-> dynamic typed language ( code flexibility)
+-> interpreted language (no compilation needed)
+-> functional programming support (first-class functions)
+-> object-oriented programming support (prototypes and classes)
+-> single-threaded language (lightweight concurrency)
+-> all IO operations are asynchronous (non-blocking) 
+
+
+
+------------------------------------------------------
+ECMAScript 
+------------------------------------------------------
+
+- standard specification for JavaScript
+- defines the core features and syntax of the language
+- evolves through yearly updates (ECMAScript versions)
+
+  -> we should be familiar with ECMAScript 2015 (ES6) to write modern JavaScript code effectively
+
+
+------------------------------------------------------
+How to run JavaScript code?
+------------------------------------------------------
+
+- using javascript interpreter / engine
+
+
+1. chrome (V8 engine - c++ )
+2. firefox (SpiderMonkey engine - c++)
+3. safari (JavaScriptCore engine - c++)
+4. edge ( Chakra / V8 engine - c++)
+
+
+5. node.js (V8 engine - c++)
+6. JVM (Nashorn engine - Java 8+)
+..
+
+
+------------------------------------------------------
+Hello World Example
+------------------------------------------------------
+
+console.log("Hello, World!");
+
+------------------------------------------------------
+javascript topics
+------------------------------------------------------
+
+level-1 ( core concepts )
+------------------------------------------------------
+
+1. data types
+2. execution context aka scope and environment
+3. functions ( deep )
+4. objects and prototypes
+5. 'this' keyword and context
+
+level-2 ( advanced concepts )
+------------------------------------------------------
+
+1. es6 and beyond (modern JavaScript features)
+2. javascript module standard ( cjs and esm)
+3. asynchronous programming (callbacks, promises, async/await)
+4. how js-code executes (event loop and concurrency model) ( in browser and node.js)
+5. testing and debugging techniques
+
+level-3 ( Web-page + javascript integration )
+------------------------------------------------------
+
+1. DOM manipulation and event handling
+2. working with forms and user input
+3. integrating third-party libraries and APIs
+4. client-side routing and single-page applications
+5. performance optimization and best practices
+
+------------------------------------------------------
