@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign up | Revature</title>
+
+  <!-- Lab 2, step 1: link the CSS file. Delete this line to see the plain Lab 1 page. -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Lab 1, step 2: header, nav, main, footer -->
+  <header>
+    <h1>Revature</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#signup">Sign up</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Lab 1, step 3: intro paragraph and image -->
+    <section id="about">
+      <h2>Learn to build web pages</h2>
+      <p>Join our beginner-friendly course. You do not need any coding experience.</p>
+      <!-- alt describes the image for people who cannot see it -->
+      <img src="images/laptop.svg" alt="A laptop showing a simple web page" width="400" height="200">
+    </section>
+
+    <section id="signup">
+      <h2>Create your account</h2>
+
+      <!--
+        label "for" matches input "id"  : clicking the label selects the input.
+        "name"                          : the key sent to the server with the value.
+        There is no server in this lab, so after you submit, look at the address bar
+        to see each name=value pair. A real site uses method="post" to keep the
+        password out of the address bar, so type a made-up password here.
+      -->
+      <form>
+
+        <!-- Lab 1, step 4: name, email, password, date of birth -->
+        <p>
+          <label for="fullname">Name</label>
+          <input type="text" id="fullname" name="fullname">
+        </p>
+
+        <p>
+          <label for="email">Email (required)</label>
+          <!-- required: the browser will not submit the form if this is empty -->
+          <input type="email" id="email" name="email" required>
+        </p>
+
+        <p>
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password">
+        </p>
+
+        <p>
+          <label for="dob">Date of birth</label>
+          <input type="date" id="dob" name="dob">
+        </p>
+
+        <!-- Lab 1, step 5: radios share one name, so only one can be chosen -->
+        <fieldset>
+          <legend>Choose your track</legend>
+          <p>
+            <input type="radio" id="track-frontend" name="track" value="frontend" checked>
+            <label for="track-frontend">Frontend</label>
+          </p>
+          <p>
+            <input type="radio" id="track-backend" name="track" value="backend">
+            <label for="track-backend">Backend</label>
+          </p>
+          <p>
+            <input type="radio" id="track-testing" name="track" value="testing">
+            <label for="track-testing">Testing</label>
+          </p>
+        </fieldset>
+
+        <p>
+          <label for="city">City</label>
+          <select id="city" name="city">
+            <option value="">Select a city</option>
+            <option value="bengaluru">Bengaluru</option>
+            <option value="chennai">Chennai</option>
+            <option value="hyderabad">Hyderabad</option>
+            <option value="mumbai">Mumbai</option>
+          </select>
+        </p>
+
+        <!-- Lab 1, step 6: checkbox and submit button -->
+        <p>
+          <input type="checkbox" id="agree" name="agree" value="yes">
+          <label for="agree">I agree to the terms</label>
+        </p>
+
+        <button type="submit">Sign up</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Revature</p>
+  </footer>
+
+</body>
+</html>

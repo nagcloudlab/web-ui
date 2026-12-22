@@ -1,0 +1,85 @@
+/* Lab 2: style the sign-up page */
+
+/* Step 2: font, text colour and page background */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  color: #1f2937;
+  background-color: #eef2f7;
+  margin: 0;
+  padding: 16px; /* keeps the card away from the screen edges on a phone */
+}
+
+header,
+footer {
+  text-align: center;
+}
+
+header {
+  margin-bottom: 24px;
+}
+
+nav a {
+  color: #1d4ed8;
+  margin: 0 8px;
+}
+
+/* Steps 3 and 4: main is a centred white card */
+main {
+  max-width: 480px;  /* never wider than 480px, but can shrink on a phone */
+  margin: 0 auto;    /* 0 top and bottom, auto left and right = centred */
+  padding: 24px;
+  box-sizing: border-box; /* the 480px includes the padding and border */
+  background-color: white;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+}
+
+img {
+  max-width: 100%;   /* never wider than the card */
+  height: auto;      /* keeps the image in proportion */
+}
+
+/* Step 5: inputs fill the card */
+input,
+select {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  box-sizing: border-box; /* padding and border are counted inside the 100% */
+  border: 1px solid #6b7280;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+/* Radios and the checkbox stay small and sit beside their labels */
+input[type="radio"],
+input[type="checkbox"] {
+  display: inline-block;
+  width: auto;
+}
+
+fieldset {
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+}
+
+fieldset p {
+  margin: 8px 0;
+}
+
+/* Step 6: the button */
+button {
+  width: 100%;
+  padding: 12px;
+  color: white;
+  background-color: #1d4ed8;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1e3a8a;
+}

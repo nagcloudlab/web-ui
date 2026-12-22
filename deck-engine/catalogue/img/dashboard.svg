@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="Inter, Helvetica, Arial, sans-serif">
+  <rect width="1200" height="700" fill="#ffffff"/>
+  <rect width="1200" height="56" fill="#F6F7F9"/><text x="28" y="36" font-size="22" font-weight="600" fill="#14213D">Ask NBank · service health (synthetic)</text>
+  <g font-size="17" fill="#4B5563">
+    <rect x="28" y="84" width="270" height="130" rx="10" fill="#fff" stroke="#E5E7EB"/><text x="48" y="116">Availability</text><text x="48" y="172" font-size="44" font-weight="700" fill="#15803D">99.98%</text>
+    <rect x="318" y="84" width="270" height="130" rx="10" fill="#fff" stroke="#E5E7EB"/><text x="338" y="116">Latency p95</text><text x="338" y="172" font-size="44" font-weight="700" fill="#14213D">205 ms</text>
+    <rect x="608" y="84" width="270" height="130" rx="10" fill="#fff" stroke="#E5E7EB"/><text x="628" y="116">Grounded answers</text><text x="628" y="172" font-size="44" font-weight="700" fill="#C81E1E">0.79</text>
+    <rect x="898" y="84" width="274" height="130" rx="10" fill="#fff" stroke="#E5E7EB"/><text x="918" y="116">Cost / request</text><text x="918" y="172" font-size="44" font-weight="700" fill="#14213D">₹0.42</text>
+  </g>
+  <rect x="28" y="240" width="1144" height="430" rx="10" fill="#fff" stroke="#E5E7EB"/>
+  <text x="48" y="276" font-size="19" font-weight="600" fill="#14213D">Grounded answers, last 12 h</text>
+  <g stroke="#E5E7EB"><line x1="60" y1="330" x2="1140" y2="330"/><line x1="60" y1="430" x2="1140" y2="430"/><line x1="60" y1="530" x2="1140" y2="530"/><line x1="60" y1="630" x2="1140" y2="630"/></g>
+  <polyline fill="none" stroke="#C81E1E" stroke-width="4" points="60,345 160,343 240,346 250,520 400,522 560,518 720,521 880,519 1040,522 1060,346 1140,344"/>
+  <line x1="245" y1="300" x2="245" y2="640" stroke="#965B0B" stroke-width="2" stroke-dasharray="6 6"/>
+  <text x="255" y="318" font-size="17" fill="#965B0B">02:04 ingest job</text>
+</svg>

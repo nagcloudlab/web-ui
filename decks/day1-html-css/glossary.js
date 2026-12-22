@@ -1,0 +1,21 @@
+/* Glossary for Web UI Day 1 (one source for the G panel and the terminology slide). */
+Deck.glossary([
+  { term: 'Internet', short: 'the network of networks', def: 'Millions of computers connected by cables, Wi-Fi and routers. It carries the web, email, video calls and more.', example: 'the roads' },
+  { term: 'Web', short: 'linked pages on the internet', def: 'The World Wide Web: pages that link to each other, served over the internet and read in a browser.', example: 'the shops along the roads', aka: 'World Wide Web, WWW' },
+  { term: 'Client', short: 'the one who asks', def: 'A program that sends requests and shows the answers. On the web, the client is your browser.', example: 'Chrome on your laptop' },
+  { term: 'Server', short: 'the one who answers', def: 'A computer (and program) that waits for requests and sends back files or data.', example: 'Live Server on your own laptop' },
+  { term: 'Browser', short: 'reads HTML, paints pages', def: 'The client program that requests pages, reads HTML and CSS, and draws the page on screen.', example: 'Chrome, Edge, Firefox, Safari' },
+  { term: 'URL', short: 'the address of a page', def: 'Uniform Resource Locator: protocol, server name and path of one resource.', example: 'https://example.com/index.html' },
+  { term: 'HTTP', short: 'the language of request and response', def: 'HyperText Transfer Protocol: the rules a browser and a server use to ask for and send pages.', example: 'GET /index.html → 200 OK', aka: 'HTTPS' },
+  { term: 'Hypertext', short: 'text with links', def: 'Text that contains links you can follow to other text, anywhere on the web.', example: 'a link to day2.html' },
+  { term: 'HTML', short: 'labels that give text meaning', def: 'HyperText Markup Language: tags around content that tell the browser what each piece is.', example: '<h1>Welcome</h1>' },
+  { term: 'Tag', short: 'a label in angle brackets', def: 'A keyword in angle brackets, such as <p>. Most come in pairs: opening and closing.', example: '<p> … </p>' },
+  { term: 'Element', short: 'opening tag + content + closing tag', def: 'One complete piece of a page: the tags and everything between them.', example: '<p>Hello</p>' },
+  { term: 'Attribute', short: 'extra information on a tag', def: 'A name="value" pair inside an opening tag that adds settings or information.', example: 'href="about.html"' },
+  { term: 'DOM', short: 'the page as a tree', def: 'Document Object Model: the tree of objects the browser builds from your HTML. JavaScript changes the page through it.', example: 'html → body → h1' },
+  { term: 'Semantic HTML', short: 'tags that say what things are', def: 'Using tags whose names describe their meaning (header, nav, main, article, footer) instead of generic divs.', example: '<nav> instead of <div class="nav">' },
+  { term: 'CSS', short: 'rules for how things look', def: 'Cascading Style Sheets: rules that select elements and set their colours, sizes, spacing and layout.', example: 'h1 { color: navy; }' },
+  { term: 'Selector', short: 'which elements a rule targets', def: 'The part of a CSS rule before the braces that picks which elements to style.', example: 'h1, .card, #logo' },
+  { term: 'Box model', short: 'content, padding, border, margin', def: 'Every element is a box: content, then padding, then border, then margin outside.', example: 'padding: 16px;' },
+  { term: 'Responsive design', short: 'one page, every screen size', def: 'Building pages that adapt their layout to phones, tablets and desktops.', example: 'max-width: 100%;' },
+]);

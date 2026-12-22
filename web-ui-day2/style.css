@@ -1,0 +1,168 @@
+/* Day 2 lab: the Cricket Live dashboard */
+
+/* Step 1: variables. Every colour that changes in dark mode lives here. */
+:root {
+    --brand: #2563eb;
+    --bg: #f3f4f6;       /* page background */
+    --card-bg: #ffffff;
+    --text: #14213d;
+    --score: #15803d;    /* the big number on each card */
+    --radius: 14px;
+}
+
+/* Final question: dark mode changes only the variables, not the rules below.
+   To switch it on, write <body class="dark"> in cricket.html. */
+.dark {
+    --brand: #1d4ed8;
+    --bg: #0f172a;
+    --card-bg: #1e293b;
+    --text: #e2e8f0;
+    --score: #4ade80;
+}
+
+body {
+    margin: 0;           /* removes the white gap around the page */
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    background: var(--bg);
+    color: var(--text);
+}
+
+/* Step 2: top bar with Flexbox */
+.topbar {
+    display: flex;
+    justify-content: space-between;  /* logo to the left, nav to the right */
+    align-items: center;             /* both on the same middle line */
+    flex-wrap: wrap;                 /* nav drops below the logo on a tiny screen */
+    gap: 8px 16px;
+    padding: 12px 20px;
+    background: #14213d;             /* dark in both themes, so no variable needed */
+}
+
+.logo {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;       /* the three links sit in a row */
+    gap: 16px;
+}
+
+nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+}
+
+nav a:hover,
+nav .active {
+    color: white;
+    text-decoration: underline;
+}
+
+main {
+    max-width: 960px;
+    margin: 0 auto;      /* centres the content on a wide screen */
+    padding: 20px;
+}
+
+/* Step 3: cards with Grid. Phone first: one column. */
+.cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+/* Screens 600px and wider: three equal columns */
+@media (min-width: 600px) {
+    .cards {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Step 4: hero with a gradient, a shadow and rounded corners */
+.hero {
+    padding: 24px;
+    color: white;
+    background: linear-gradient(135deg, var(--brand), #7c3aed);
+    border-radius: var(--radius);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.hero h1 {
+    margin: 8px 0 0;
+    font-size: 36px;
+}
+
+.hero p {
+    margin: 0;
+}
+
+/* Step 5: cards lift on hover */
+.card {
+    padding: 16px;
+    background: var(--card-bg);
+    border-radius: var(--radius);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    /* transition goes here, not in :hover, so the card also comes down smoothly */
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-6px);     /* minus = up */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card h3 {
+    margin: 0;
+}
+
+.card p {
+    margin: 0;
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--score);
+}
+
+/* Step 6: the LIVE badge with a pulsing dot */
+.live {
+    display: inline-block;
+    padding: 2px 12px;
+    background: #dc2626;
+    border-radius: 999px;            /* very large radius = pill shape */
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.live::before {
+    content: "●";                    /* without content, ::before does not appear */
+    display: inline-block;           /* transform does not work on inline elements */
+    margin-right: 6px;
+    animation: pulse 1.2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    50% {
+        opacity: 0.3;
+        transform: scale(1.3);
+    }
+}
+
+footer {
+    padding: 20px;
+    text-align: center;
+}
+
+/* Some people feel dizzy from motion: stop it if they asked their device to */
+@media (prefers-reduced-motion: reduce) {
+    .live::before {
+        animation: none;
+    }
+
+    .card {
+        transition: none;
+    }
+}

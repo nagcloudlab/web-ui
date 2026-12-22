@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- Without this line, phones pretend to be 980px wide and @media does not work -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricket Live</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- Dark mode: change <body> to <body class="dark"> and save -->
+<body>
+
+    <header class="topbar">
+        <a class="logo" href="#">🏏 Cricket Live</a>
+        <nav>
+            <a href="#" class="active">Scores</a>
+            <a href="#">News</a>
+            <a href="#">Teams</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <!-- The dot before LIVE is not here: CSS adds it with ::before -->
+            <span class="live">LIVE</span>
+            <h1>India 287/4</h1>
+            <p>India vs Australia · Day 2</p>
+        </section>
+
+        <section class="cards">
+            <article class="card"><h3>Kohli</h3><p>112*</p></article>
+            <article class="card"><h3>Gill</h3><p>64</p></article>
+            <article class="card"><h3>Bumrah</h3><p>2/41</p></article>
+        </section>
+    </main>
+
+    <footer>© 2026 Cricket Live</footer>
+
+</body>
+</html>
