@@ -248,10 +248,10 @@ const helloWithAuthAndEmoji = withEmoji(withAuth(hello),"☺️");
 
 function teach(subject) {
     console.log("teaching " + subject);
-    let notes = "Some notes about " + subject;
+    let notes = subject + " notes";
     let fun="bla bla bla";
     function learn() {
-        debugger; // This will allow us to inspect the closure in the developer tools
+        // debugger;
         console.log("learning with " + notes);
     }
     console.log("teaching ends");
@@ -259,5 +259,105 @@ function teach(subject) {
 }
 
 
-const learnJS = teach("JavaScript");
-learnJS();
+// const learnJS = teach("JavaScript");
+// learnJS();
+// learnJS();
+
+//-------------------------------------------
+// Where we use closures?
+//-------------------------------------------
+
+// #1 Data encapsulation  ( Module Pattern )
+
+// e.g counter module
+// - count
+// - increment
+// - getCount
+
+
+// - IIFE (Immediately Invoked Function Expression) to create a counter module with private state
+// - self-executing function to initialize the counter module
+
+// why we need IIFE? -> to define module with private state and avoid polluting global scope
+
+// 2 modules standards 
+// - cj (CommonJS)
+// - esm (ES Modules)
+
+const counter = (function counterInit(){
+    console.log("counterInit called");
+    // private variable
+    let count=0; // this variable in function-scope, accessible only within this function
+    // public API
+    function increment() {
+        count++;
+    }
+    function getCount() {
+        return count;
+    }
+    return {
+        increment: increment,
+        getCount: getCount
+    };
+})()
+
+// const counter1 = counterInit(); // closure instance for counter1
+// counter1.increment();
+// counter1.increment();
+// console.log(counter1.getCount()); // 2
+
+// const counter2 = counterInit(); // closure instance for counter2
+// console.log(counter2.getCount()); // 0
+
+
+// counter.increment();
+// counter.increment();
+// console.log(counter.getCount()); // 2
+
+//-----------------------------------------
+// #2 Function factories
+//-----------------------------------------
+
+// HOF (Higher-Order Function) that takes a function as input and returns a new function
+function withEmoji(fn, emoji="😁") {
+    return function() {
+        fn();
+        console.log(emoji);
+    };
+}
+
+function hello() {
+    console.log("Hello!");
+}
+
+const helloWithEmoji = withEmoji(hello);
+// helloWithEmoji();
+
+
+//-----------------------------------------
+// #3 to capture `this` in closures
+//-----------------------------------------
+
+// function fn() {
+//     console.log("Function called");
+// }
+// window.setInterval(fn, 1000); // call fn every 1000ms (1 second)
+
+// Quiz ?
+
+function Person(name,count) {
+    this.name = name; // this => instance of Person
+    this.count = count;
+    const personRef = this; // store reference to the Person instance
+    function intervalEvenHandler() {
+        console.log("tick.");
+        personRef.count++; // this refers to the global object (window) in this context, not the Person instance
+        console.log(personRef.name + " count: " + personRef.count); // Alice - 1, 2, 3 ...
+    }
+    window.setInterval(intervalEvenHandler, 1000);
+}
+
+const person1 = new Person("Alice", 0);
+
+
+//-----------------------------------------------
