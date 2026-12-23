@@ -1,0 +1,16 @@
+
+
+
+js programming without modules standards
+
+-> global namespace pollution
+    -> using IIFE (Immediately Invoked Function Expression) to avoid polluting the global namespace
+-> loading order matters when using IIFE modules without a module loader
+
+
+solution:
+
+ -> using Module standards 
+
+        b. CommonJS (used in Node.js) -> cjs 
+        c. ES Modules (ESM) (used in modern JavaScript, supported in browsers and Node.js) -> esm
