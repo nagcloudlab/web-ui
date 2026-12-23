@@ -95,10 +95,10 @@ function doTraining(subject, duration){
 // External trainer
 //-----------------------------
 
-let trainer1={
+let trainer={
     trainerName: "Nag"
 }
-Object.preventExtensions(trainer1)
+Object.preventExtensions(trainer)
 
 let trainer2={
     trainerName: "Brayan"
@@ -110,21 +110,21 @@ Object.preventExtensions(trainer2)
 // 3 ways , we do dynamic binding
 
 // way-1: using call() method
-doTraining.call(trainer1, "JavaScript", 1) // dynamic binding for week-1
-doTraining.call(trainer2, "Java", 2) // dynamic binding for week-1
+// doTraining.call(trainer, "JavaScript", 1) // dynamic binding for week-1
+// doTraining.call(trainer2, "Java", 2) // dynamic binding for week-1
 
 // way-2: using apply() method
-doTraining.apply(trainer1, ["JavaScript", 1])
-doTraining.apply(trainer2, ["Java", 2])
+// doTraining.apply(trainer, ["JavaScript", 1])
+// doTraining.apply(trainer2, ["Java", 2])
 
 // call vs apply
 // call: arguments are passed individually
 // apply: arguments are passed as an array
 
 // way-3: using bind() method
-const newFunc=doTraining.bind(trainer1,"JavaScript", 1)
-newFunc() // dynamic binding using bind() method
-newFunc() // dynamic binding using bind() method
+// const newFunc=doTraining.bind(trainer,"JavaScript", 1)
+// newFunc() // dynamic binding using bind() method
+// newFunc() // dynamic binding using bind() method
 
 // In summary:
 // call() and apply() invoke the function immediately with a specified 'this' context.
@@ -148,3 +148,29 @@ const p1={
 
 
 //------------------------------
+
+
+// Quiz:
+const trainer1={
+    trainerName: "Nag",
+    doTeach(){
+        console.log(this.trainerName+" is teaching")
+        const trainerRef = this
+        const askQues=function(question){
+            console.log(trainerRef.trainerName+" is answering "+question)
+        }
+        console.log("Teaching ends")
+        return askQues
+    }
+}
+
+// const askQuesFn = trainer1.doTeach()
+// askQuesFn("Q1")
+// askQuesFn("Q2")
+
+const newTrainer ={
+    trainerName: "Brayan"
+}
+const askQuesFn2 = trainer1.doTeach.call(newTrainer)
+askQuesFn2("Q3")
+askQuesFn2("Q4")
