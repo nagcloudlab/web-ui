@@ -1,0 +1,40 @@
+
+
+
+
+HTML + CSS -> static web-site
+HTML + CSS + JS -> dynamic web-site
+
+------------------------------------------
+
+Why we need javascript with Web-pages?
+
+-> using browser-Apis, javascript programs can bring interactivity and dynamic behavior to web-pages
+
+browser APIs 
+---------------
+    -> w3c recommended APIs, browser vendor(s) implemented these Apis natively ( c++ ),
+                but are exposed to javascript objects for developers to use
+     e.g
+
+        -> DOM, XHR , Fetch , ..
+
+Using DOM (Document Object Model)
+-----------------------------------
+-> can create/update/delete HTML elements dynamically
+-> can change element content dynamically
+-> can change HTML element styles dynamically
+-> can handle user events like clicks, form submissions, etc.
+
+....
+Using XHR (XMLHttpRequest) / Fetch API
+--------------------------------------
+-> can make asynchronous http-requests to the server 
+   without reloading the page
+
+Using Timers (setTimeout | setInterval)
+--------------------------------------
+-> can execute some actions on timeout | time interval (setTimeout | setInterval)
+
+
+---------------------------------------

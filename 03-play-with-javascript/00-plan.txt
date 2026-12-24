@@ -78,18 +78,15 @@ level-2 ( advanced concepts )
 ------------------------------------------------------
 
 1. es6 and beyond (modern JavaScript features)
-2. javascript module standard ( cjs and esm) [- how to organize and use modules]
-3. asynchronous programming (callbacks, promises, async/await)
-4. how js-code executes (event loop and concurrency model) ( in browser and node.js)
-5. testing and debugging techniques
+2. asynchronous programming (callbacks, promises, async/await)
+3. javascript module standard ( cjs and esm)
 
-level-3 ( Web-page + javascript integration )
+
+level-3 - dynamic web - UI applications
 ------------------------------------------------------
 
-1. DOM manipulation and event handling
-2. working with forms and user input
-3. integrating third-party libraries and APIs
-4. client-side routing and single-page applications
-5. performance optimization and best practices
+1- HTML + CSS + JAVASCRIPT + Browser APIs
 
 ------------------------------------------------------
+
+=> how js-code executes (event loop and concurrency model) ( in browser and node.js)
