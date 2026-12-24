@@ -1,6 +1,6 @@
 
 
-
+------------------------------------------
 
 HTML + CSS -> static web-site
 HTML + CSS + JS -> dynamic web-site
@@ -38,3 +38,63 @@ Using Timers (setTimeout | setInterval)
 
 
 ---------------------------------------
+
+
+
+complexities using plain-javascript ( Your-code ) with Browser APIs directly
+----------------------------------------------------------------------------
+
+
+1. browser compatibility issues: different browsers may implement APIs differently
+    => www.caniuse.com can be used to check browser compatibility for different APIs
+2. performance issues: making multiple DOM manipulations or network requests 
+   can slow down the web-page
+3. memory management issues: improper handling of DOM elements or large data sets can lead to memory leaks and increased memory usage
+4. code maintainability issues: managing complex interactions and state with plain JavaScript can become difficult to maintain as the application grows
+5. lack of modularity: plain JavaScript code can become monolithic and hard to modularize, making it challenging to reuse components across different parts of the application
+6. testing difficulties: plain JavaScript code can be harder to test due to tight coupling with the DOM and lack of clear separation of concerns
+7. refactoring difficulties: as the application grows, refactoring plain JavaScript code can become challenging due to tight coupling with the DOM and interdependent logic
+
+
+Solution(s)
+
+-> Use JavaScript frameworks and libraries 
+
+1. JQuery: simplifies DOM manipulation, event handling, and Async HTTP requests
+
+MVC (Model-View-Controller): architectural pattern 
+----------------------------------------------------
+
+2. Knockout.js
+3. Ember.js
+4. DOJO javascript toolkit
+5. ExtJS from sencha ( commercial )
+6. Ember.js
+7. AngularJS (maintained by Google)
+
+Components-based frameworks: focus on building reusable UI components
+---------------------------------------------------------------
+
+1. React.js (maintained by Facebook)
+2. Vue.js
+3. Angular (maintained by Google). ( Week-2  schedule )
+...
+
+React.js Framework
+-------------------
+
+1. Next.js (framework for server-rendered React applications)
+
+
+------------------
+
+core concepts:
+
+- HTML
+- CSS
+- JAVASCRIPT
+- BROWSER APIs
++
+- Libraries (like React.js, Vue.js, jQuery, etc.)
+
+------------------

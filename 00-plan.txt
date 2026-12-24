@@ -89,4 +89,20 @@ level-3 - dynamic web - UI applications
 
 ------------------------------------------------------
 
-=> how js-code executes (event loop and concurrency model) ( in browser and node.js)
+=> how js-code executes in browser 
+
+---------------------------------------------
+e.g browser e.g Chrome, Firefox, Safari architecture
+---------------------------------------------
+
+  1. Web APIs ( provided by the browser, e.g., DOM manipulation, fetch API, setTimeout)
+  2. Even-Queue/ Task Queue 
+  3. Event Loop ( continuously checks the task queue and executes pending tasks) ( run by single-threaded JavaScript engine)
+  4. JavaScript engine ( e.g., V8, SpiderMonkey, JavaScriptCore) -> executes the JavaScript code ( ECMAScript specification)
+      a. single-call stack ( function calls are pushed and popped from the stack)
+      b. heap memory ( used for dynamic memory allocation, e.g., objects and closures)
+  5. Rendering engine ( e.g., Blink, WebKit) -> paints the UI on the screen based on the updated DOM and CSSOM
+  
+
+---------------------------------------------------------------
+
